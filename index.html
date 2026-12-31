@@ -4,8 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="description" content="Site académique de Pr. Younes Benhouria, Maître de Conférences à l'ENAM. Recherche, publications, enseignement, CV et contact.">
-<meta name="theme-color" content="#17493f">
-<title>Pr. Younes BENHOURIA — Enseignement & recherche</title>
+<meta name="theme-color" content="#0b302a">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Pr. Younes BENHOURIA — Smart Agriculture · IoT · IA">
+<meta property="og:description" content="Enseignement et recherche à la croisée de l’agriculture intelligente, des systèmes connectés et de l’intelligence artificielle.">
+<meta property="og:image" content="https://ybenhouria.github.io/smart-agriculture.webp">
+<title>Pr. Younes BENHOURIA — Smart Agriculture · IoT · IA</title>
 <style>
 :root{--bg:#f7f7f2;--paper:#fff;--ink:#1f2c29;--muted:#64726b;--green:#17493f;--dark:#113b33;--soft:#e5eee7;--accent:#ba6c45;--line:#dce3da;--radius:17px;--shadow:0 16px 48px rgba(30,55,43,.07);--max:1156px}
 *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:94px}body{margin:0;font-family:Inter,"Segoe UI",Arial,sans-serif;color:var(--ink);background:var(--bg);line-height:1.6}a{color:var(--green);text-underline-offset:4px}button,input,select{font:inherit}button{cursor:pointer}button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid var(--accent);outline-offset:3px}a:focus:not(:focus-visible){outline:none}h1,h2,h3,p{margin:0}h1,h2{font-family:Georgia,"Times New Roman",serif;font-weight:500;letter-spacing:-.035em;line-height:1.1}h2{font-size:clamp(2.15rem,4vw,3.25rem);color:var(--dark)}h3{line-height:1.3;font-weight:650}p{color:var(--muted)}.wrap{max-width:var(--max);margin:auto;padding:0 30px}.skip{position:absolute;left:12px;top:-90px;background:white;padding:10px;z-index:20}.skip:focus{top:10px}.header{background:rgba(247,247,242,.97);position:sticky;top:0;z-index:9;border-bottom:1px solid var(--line)}.header-inner{display:flex;align-items:center;justify-content:space-between;gap:20px;min-height:75px}.brand{display:flex;align-items:center;gap:11px;text-decoration:none;white-space:nowrap;font-size:.92rem;font-weight:750;letter-spacing:.01em}.brand-mark{display:grid;place-items:center;width:38px;height:38px;background:var(--green);color:white;font-family:Georgia,serif;font-size:16px;border-radius:10px;letter-spacing:-.06em}.nav{display:flex;align-items:center;gap:24px}.nav a{color:var(--muted);text-decoration:none;font-size:.87rem;font-weight:600;white-space:nowrap}.nav a:hover,.nav a[aria-current]{color:var(--green);text-decoration:underline;text-decoration-thickness:2px}.menu-toggle{display:none;border:1px solid var(--line);background:var(--paper);padding:7px 11px;border-radius:8px;color:var(--green);font-weight:650}
@@ -18,13 +22,82 @@
 @media(max-width:480px){.wrap{padding:0 17px}.hero h1{font-size:3rem}.grid3,.cv-grid{grid-template-columns:1fr}.tile{min-height:0}.pub{grid-template-columns:1fr;gap:8px;padding:17px 0}.pub-meta{flex-direction:row;align-items:center}.metric{padding:17px}.metric strong{font-size:1.9rem}.panel{padding:19px}.contact-panel{padding:24px}.filters label{min-width:0;flex:1}.filters .search{flex-basis:100%}.footer{padding-bottom:22px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 @media print{body{background:white;color:black;font-size:10pt}.header,.hero,.section:not(#cv),.footer,.btn,.skip{display:none!important}#cv{border:0;padding:0}.wrap{max-width:none;padding:0}.print-only{display:block}.cv-grid{display:block}.panel{border:none;padding:8px 0;box-shadow:none;break-inside:avoid}.section-head{display:block;margin-bottom:15px}.section-head h2{font-size:25pt}.section-head p{max-width:none}.cv-grid ul{font-size:10pt}.print-only p{color:#333}}
+
+/* AgriTech identity — natural colours, connected field imagery and clear academic navigation */
+:root{--bg:#f5f7f0;--paper:#fff;--ink:#16322b;--muted:#52675e;--green:#156047;--dark:#0b302a;--soft:#e2efe3;--accent:#8b691c;--line:#d8e4d9;--shadow:0 18px 40px rgba(16,59,37,.075)}
+.header{background:rgba(248,250,245,.97);border-bottom:1px solid #cddbd0}
+.brand-mark{width:43px;height:43px;border-radius:12px;background:var(--dark);font-size:18px;box-shadow:inset 0 -3px 0 #7fbd7b}
+.brand{font-weight:750;line-height:1.2;letter-spacing:-.015em}
+.brand small{display:block;font-size:.66rem;font-weight:600;letter-spacing:.015em;color:#567960;margin-top:4px}
+.nav a{font-weight:650;color:#315448}
+.nav a:hover,.nav a[aria-current]{color:#0b302a;text-decoration-color:#76a85d}
+.hero{position:relative;background:radial-gradient(ellipse at 86% 0%,#235f49 0%,transparent 51%),linear-gradient(115deg,#0b302a,#16483d);padding:54px 0 22px;color:#fff;isolation:isolate}
+.hero-grid{grid-template-columns:1.04fr 1fr;gap:38px;align-items:center}
+.hero .eyebrow{color:#bcd88e;letter-spacing:.12em;margin-bottom:13px;font-size:.7rem}
+.hero h1{line-height:1.04;color:#fbfff8;font-size:clamp(2.6rem,4.9vw,4.55rem);margin-bottom:15px;letter-spacing:-.043em}
+.hero h1 span{color:#f8fff4}
+.hero .role{color:#d9ecd9;font-size:1.02rem;margin-bottom:3px}
+.hero .institution{color:#bad2c8;font-size:.9rem;margin-bottom:19px}
+.hero-theme{font-weight:720;color:#d4e9aa;font-size:1.16rem;letter-spacing:-.015em;line-height:1.4;margin-bottom:10px;max-width:570px}
+.hero .intro{color:#d4e5dc;font-size:.94rem;line-height:1.66;margin-bottom:17px;max-width:580px}
+.focus-links{display:flex;gap:7px;flex-wrap:wrap;margin:0 0 21px}
+.focus-links a{display:inline-flex;align-items:center;gap:7px;border:1px solid #648b76;border-radius:50px;color:#f4fff0;font-size:.73rem;font-weight:650;text-decoration:none;padding:5px 10px;background:#ffffff0b}
+.focus-links a:hover{background:#ffffff22;border-color:#c2d994}
+.topic-dot{height:7px;width:7px;border-radius:50%;background:#b9db81;box-shadow:0 0 0 2px #b9db8130}
+.hero .btn{background:#c5df94;color:#173225;border-color:#c5df94;box-shadow:none;font-weight:750}
+.hero .btn:hover{background:#d6efa9;border-color:#d6efa9}
+.hero .btn.secondary{background:#ffffff08;color:#f4fff1;border-color:#759984}
+.hero .btn.secondary:hover{background:#ffffff18}
+.agri-hero{margin:0;border:1px solid #82a88a60;border-radius:22px;overflow:hidden;position:relative;align-self:stretch;isolation:isolate;min-height:432px;background:#294e36;box-shadow:0 20px 40px #051e2040}
+.agri-hero:after{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(0deg,rgba(6,28,20,.95) 0%,rgba(6,28,20,.63) 22%,transparent 56%);pointer-events:none}
+.agri-hero img{display:block;width:100%;height:100%;position:absolute;inset:0;object-fit:cover;object-position:74% center}
+.agri-hero figcaption{position:absolute;bottom:0;left:0;right:0;z-index:2;padding:24px 25px 19px;display:flex;flex-direction:column;gap:3px;color:#fff}
+.agri-hero figcaption strong{font-family:Georgia,"Times New Roman",serif;letter-spacing:-.02em;font-size:clamp(1.45rem,2.6vw,2.25rem);font-weight:500;line-height:1.08;text-shadow:0 2px 8px #082b24}
+.visual-kicker{font-size:.66rem;font-weight:700;letter-spacing:.16em;color:#d1e4a5;display:flex;align-items:center;gap:8px;margin-bottom:5px}
+.visual-kicker:before{content:"";background:#ccdf98;width:7px;height:7px;border-radius:50%;box-shadow:0 0 0 4px #c2e88425}
+.visual-caption{font-size:.79rem;color:#e2eee2;margin-top:4px}
+.visual-note{font-size:.62rem;color:#dbe8d8;align-self:flex-end;margin-top:9px}
+.hero .profiles{margin-top:23px}
+.hero .profiles a{background:#ffffff0c;color:#eaf5e9;border-color:#648577;border-radius:8px}
+.hero .profiles a:hover{background:#ffffff1c;border-color:#b6cf9b}
+.hero .metrics{margin-top:23px;border-radius:15px;border:1px solid #8bab9a;background:#f8fcf4;color:#16322b;box-shadow:0 9px 24px #062d2230}
+.hero .metric{border-color:#d8e4d3;padding:19px 23px}
+.hero .metric strong{color:#175d45;font-size:2.45rem}
+.hero .metric span{color:#4b685b}
+.hero .note{color:#bad0c4;margin-top:8px;font-size:.72rem}
+.section{border-top:1px solid #dbe5d8}
+.section-head h2{color:#123b30}
+.section .eyebrow{color:#216e57}
+.section .tile-tag{background:#e2efe0;color:#286345;border-radius:5px;letter-spacing:.01em}
+#enseignement .tile{border-top:3px solid #96b98a}
+#enseignement .tile:nth-child(-n+3){border-top-color:#397a52}
+#recherche{background:#e9f1e6}
+#recherche .tile{background:#fbfdf8;border-color:#c9dbcc}
+#recherche .research-primary{border-top:3px solid #267096;box-shadow:0 7px 18px #125d3c0d}
+#recherche #axe-agritech{border-top-color:#45894d}
+#recherche #axe-ia{border-top-color:#158080}
+#recherche .research-primary .tile-tag{background:#d8eade;color:#17583e}
+#axe-agritech,#axe-ia,#axe-data{scroll-margin-top:110px}
+#projets{background:#f0f4eb}
+#projets .tile{border-left:3px solid #7e9e6f}
+#qcm .panel:first-child{border-top:3px solid #469265}
+.pub:hover{background:#e8f1e54d}
+.btn{background:#145944;border-color:#145944}
+.btn:hover{background:#0b302a}
+.btn.secondary{background:transparent;color:#145944;border-color:#c8daca}
+.btn.secondary:hover{background:#e2efe3}
+.contact-panel{background:linear-gradient(120deg,#0b302a,#165b47);box-shadow:0 16px 28px #0d452c12}
+@media(max-width:1050px){.hero-grid{gap:27px}.hero h1{font-size:clamp(2.5rem,5.1vw,4.25rem)}.agri-hero{min-height:410px}.nav{gap:15px}.brand small{font-size:.63rem}}
+@media(max-width:800px){.header-inner{min-height:70px}.nav{top:70px;background:#f8faf5}.hero{padding:36px 0 20px}.hero-grid{grid-template-columns:1fr;gap:23px}.hero h1{font-size:clamp(2.8rem,8.8vw,4.6rem)}.hero .intro{font-size:.97rem}.agri-hero{min-height:0;aspect-ratio:1.77}.agri-hero img{object-position:center}.agri-hero figcaption{padding:18px}.hero .metric{padding:15px}.hero .metric:nth-child(2){border-right:0}.hero .metric:nth-child(-n+2){border-bottom:1px solid #d8e4d3}.hero .metric strong{font-size:2.1rem}}
+@media(max-width:480px){.wrap{padding:0 17px}.hero h1{font-size:clamp(2.5rem,10vw,3.15rem)}.hero-theme{font-size:1.05rem}.agri-hero{aspect-ratio:1.43}.agri-hero img{object-position:70% center}.agri-hero figcaption strong{font-size:1.55rem}.visual-note{font-size:.57rem}.focus-links{gap:6px}.focus-links a{font-size:.68rem;padding:5px 8px}.hero .profiles{gap:7px}.hero .profiles a{font-size:.73rem;padding:6px 8px}.hero .metric strong{font-size:1.8rem}}
+
 </style>
 </head>
 <body>
 <a class="skip" href="#main">Aller au contenu</a>
 <header class="header">
 <div class="wrap header-inner">
-<a href="#accueil" class="brand"><span class="brand-mark" aria-hidden="true">YB</span>Younes BENHOURIA</a>
+<a href="#accueil" class="brand"><span class="brand-mark" aria-hidden="true">YB</span><span>Younes BENHOURIA<small>Smart Agriculture · IoT · IA</small></span></a>
 <button type="button" class="menu-toggle" aria-expanded="false" aria-controls="nav">Menu</button>
 <nav class="nav" id="nav" aria-label="Navigation principale"><a href="#accueil">Accueil</a><a href="#enseignement">Enseignement</a><a href="#recherche">Recherche</a><a href="#publications">Publications</a><a href="#projets">Projets</a><a href="#qcm">QCM</a><a href="#cv">CV</a><a href="#contact">Contact</a></nav>
 </div>
@@ -34,17 +107,17 @@
 <div class="wrap">
 <div class="hero-grid">
 <div>
-<div class="eyebrow">Enseignement & recherche</div>
+<div class="eyebrow">Enseignement & recherche · ENAM</div>
 <h1>Pr. Younes <span>BENHOURIA</span></h1>
 <p class="role">Maître de Conférences · Physique informatique</p>
 <p class="institution">École Nationale d’Agriculture de Meknès (ENAM), Maroc</p>
-<p class="intro">À l’interface de la physique des matériaux, de l’intelligence artificielle et de l’agriculture numérique. Mes activités associent modélisation scientifique, analyse de données et systèmes connectés, avec un intérêt particulier pour l’enseignement et les applications à l’agriculture durable.</p>
+<p class="hero-theme">Agriculture intelligente, objets connectés et intelligence artificielle</p><p class="intro">À l’interface de la physique des matériaux et du numérique, mes activités associent modélisation scientifique, analyse de données et systèmes connectés pour des applications à l’agriculture durable.</p><div class="focus-links" aria-label="Thèmes de recherche"><a href="#axe-agritech"><span class="topic-dot" aria-hidden="true"></span>Smart Agriculture</a><a href="#axe-agritech"><span class="topic-dot" aria-hidden="true"></span>IoT</a><a href="#axe-ia"><span class="topic-dot" aria-hidden="true"></span>IA & Data Science</a></div>
 <div class="buttons"><a href="#publications" class="btn">Découvrir mes publications <span aria-hidden="true">↗</span></a><a href="#enseignement" class="btn secondary">Espace enseignement</a></div>
 </div>
-<aside class="identity" aria-label="Profil académique">
-<div><div class="monogram" aria-label="Initiales YB">YB</div><h2>Professeur-chercheur</h2><p>Doctorat en physique informatique<br>Université Moulay Ismaïl, 2015</p></div>
-<div class="location">Meknès, Maroc · ENAM</div>
-</aside>
+<figure class="agri-hero" aria-label="Illustration de l’agriculture connectée">
+  <img src="smart-agriculture.webp" width="1672" height="941" alt="Illustration réaliste d’une station de capteurs connectés alimentée par l’énergie solaire dans un champ cultivé et irrigué au goutte-à-goutte, avec des collines en arrière-plan." fetchpriority="high">
+  <figcaption><span class="visual-kicker">AGRICULTURE DE PRÉCISION</span><strong>Observer. Analyser. Optimiser.</strong><span class="visual-caption">Capteurs · Données · Décision</span><span class="visual-note">Illustration générée par IA</span></figcaption>
+</figure>
 </div>
 <div class="profiles"><a href="https://orcid.org/0000-0003-1356-7535" target="_blank" rel="noopener noreferrer">ORCID ↗</a><a href="https://www.scopus.com/authid/detail.uri?authorId=55386106400" target="_blank" rel="noopener noreferrer">Scopus ↗</a><a href="https://www.researchgate.net/profile/Younes-Benhouria" target="_blank" rel="noopener noreferrer">ResearchGate ↗</a><a href="https://scholar.google.com/scholar?q=Younes+Benhouria" target="_blank" rel="noopener noreferrer">Recherche Google Scholar ↗</a><a href="mailto:ybenhouria@enameknes.ac.ma">Email professionnel</a></div>
 <div class="metrics" aria-label="Indicateurs académiques"><div class="metric"><strong>56</strong><span>Documents Scopus</span></div><div class="metric"><strong>1 267</strong><span>Citations Scopus</span></div><div class="metric"><strong>21</strong><span>Indice h Scopus</span></div><div class="metric"><strong>2015</strong><span>Doctorat</span></div></div>
@@ -68,12 +141,12 @@
 <section class="section" id="recherche"><div class="wrap">
 <div class="section-head"><div><div class="eyebrow">Axes scientifiques</div><h2>Recherche</h2></div><p>Des méthodes numériques et expérimentales dédiées aux systèmes physiques et intelligents.</p></div>
 <div class="grid3">
-<article class="tile"><span class="tile-tag">IA</span><h3>Machine learning & deep learning</h3><p>Modèles prédictifs, séries temporelles, modèles hybrides et apprentissage guidé par la physique.</p><div class="tags"><span>Python</span><span>Scikit-learn</span><span>LSTM</span></div></article>
-<article class="tile"><span class="tile-tag">AgriTech</span><h3>IoT & agriculture intelligente</h3><p>Acquisition de données, pilotage de l’irrigation et optimisation de la gestion de l’eau.</p><div class="tags"><span>ESP32</span><span>LoRaWAN</span><span>Capteurs</span></div></article>
-<article class="tile"><span class="tile-tag">Robotique</span><h3>Robotique mobile</h3><p>Navigation visuelle, imitation learning et perception pour systèmes autonomes.</p><div class="tags"><span>Vision</span><span>Transformers</span><span>Imitation learning</span></div></article>
+<article class="tile research-primary" id="axe-agritech"><span class="tile-tag">AgriTech</span><h3>IoT & agriculture intelligente</h3><p>Acquisition de données, pilotage de l’irrigation et optimisation de la gestion de l’eau.</p><div class="tags"><span>ESP32</span><span>LoRaWAN</span><span>Capteurs</span></div></article>
+<article class="tile research-primary" id="axe-ia"><span class="tile-tag">IA</span><h3>Machine learning & deep learning</h3><p>Modèles prédictifs, séries temporelles, modèles hybrides et apprentissage guidé par la physique.</p><div class="tags"><span>Python</span><span>Scikit-learn</span><span>LSTM</span></div></article>
+<article class="tile research-primary"><span class="tile-tag">Robotique</span><h3>Robotique mobile</h3><p>Navigation visuelle, imitation learning et perception pour systèmes autonomes.</p><div class="tags"><span>Vision</span><span>Transformers</span><span>Imitation learning</span></div></article>
 <article class="tile"><span class="tile-tag">Matériaux</span><h3>Matériaux fonctionnels</h3><p>Modélisation des propriétés électroniques, optiques, magnétiques et thermoélectriques.</p><div class="tags"><span>Simulation</span><span>DFT</span><span>Pérovskites</span></div></article>
 <article class="tile"><span class="tile-tag">Énergie</span><h3>Photovoltaïque & énergie solaire</h3><p>Optimisation de cellules solaires et prévision de l’irradiance.</p><div class="tags"><span>SCAPS-1D</span><span>Photovoltaïque</span><span>Prévision</span></div></article>
-<article class="tile"><span class="tile-tag">Données</span><h3>Data science & calcul scientifique</h3><p>Exploration, traitement et interprétation des données pour la recherche appliquée.</p><div class="tags"><span>NumPy</span><span>Pandas</span><span>Matplotlib</span></div></article>
+<article class="tile" id="axe-data"><span class="tile-tag">Données</span><h3>Data science & calcul scientifique</h3><p>Exploration, traitement et interprétation des données pour la recherche appliquée.</p><div class="tags"><span>NumPy</span><span>Pandas</span><span>Matplotlib</span></div></article>
 </div></div></section>
 <section class="section" id="publications"><div class="wrap">
 <div class="section-head"><div><div class="eyebrow">Bibliographie</div><h2>Publications scientifiques</h2></div><p>22 références recensées dans le CV pour la période 2021–2026, avec accès à leurs DOI.</p></div>
