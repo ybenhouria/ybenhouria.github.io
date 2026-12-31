@@ -161,6 +161,25 @@
 }
 @media(max-width:360px){.hero-profile{max-width:195px}.hero-copy h1{font-size:2.35rem}.hero-copy .btn{font-size:.75rem}}
 
+
+/* Refined portrait sizing and shared top alignment */
+@media(min-width:981px){
+.hero-grid{grid-template-columns:clamp(238px,21.6vw,288px) minmax(0,1.16fr) minmax(0,.88fr);align-items:start;gap:26px}
+.hero-profile{align-self:start}
+.hero-copy{align-self:start}
+.hero-grid .agri-hero{align-self:stretch}
+}
+@media(max-width:1120px) and (min-width:981px){
+.hero-grid{grid-template-columns:232px minmax(0,1.19fr) minmax(0,.81fr);gap:20px}
+.hero-copy h1{font-size:clamp(2.25rem,3.5vw,3rem)}
+}
+@media(max-width:980px) and (min-width:601px){
+.hero-grid{grid-template-columns:clamp(215px,32vw,275px) minmax(0,1fr);align-items:start}
+.hero-profile,.hero-copy{align-self:start}
+}
+@media(max-width:600px){.hero-profile{max-width:238px}}
+@media(max-width:360px){.hero-profile{max-width:208px}}
+
 </style>
 <link rel="canonical" href="https://ybenhouria.github.io/en.html">
 <link rel="alternate" hreflang="fr" href="https://ybenhouria.github.io/">
