@@ -99,14 +99,14 @@
 .language-switch a:not([aria-current]):hover{background:#dbe9d8}
 .header-inner{gap:14px}
 .nav{gap:19px}
-.profile-heading{display:grid;grid-template-columns:112px minmax(0,1fr);gap:19px;align-items:center;margin-bottom:15px}
+.profile-heading{display:grid;grid-template-columns:166px minmax(0,1fr);gap:19px;align-items:center;margin-bottom:15px}
 .profile-heading .eyebrow{margin-bottom:11px;font-size:.68rem;letter-spacing:.08em}
-.profile-heading h1{font-size:clamp(2.2rem,4.25vw,3.8rem);margin:0;line-height:1.05;overflow-wrap:anywhere}
-.profile-portrait{display:block;width:112px;height:132px;border-radius:16px;object-fit:cover;object-position:center 39%;border:3px solid #d4e9aa;box-shadow:0 8px 25px #06272163;background:#dfe8da}
+.profile-heading h1{font-size:clamp(2.28rem,3.55vw,3.15rem);margin:0;line-height:1.05;overflow-wrap:anywhere}
+.profile-photo-link{display:block;width:fit-content;border-radius:16px;text-decoration:none}.profile-photo-link:focus-visible{outline:3px solid #d4e9aa;outline-offset:4px}.profile-portrait{display:block;width:166px;height:221px;border-radius:16px;object-fit:cover;object-position:center;border:3px solid #d4e9aa;box-shadow:0 8px 25px #06272163;background:#dfe8da}
 @media(max-width:1080px){.header-inner{gap:12px}.nav{gap:12px}.nav a{font-size:.82rem}.language-switch a{padding:5px 7px}}
-@media(max-width:960px){.header-inner{min-height:70px;justify-content:flex-start}.brand{margin-right:auto}.menu-toggle{display:block;order:3}.nav{display:none;position:absolute;top:70px;left:0;right:0;background:#f8faf5;border-bottom:1px solid #d8e4d9;padding:12px 23px 18px;box-shadow:0 18px 40px rgba(16,59,37,.075);flex-wrap:wrap;gap:15px}.nav.open{display:flex}.nav a{font-size:.9rem;padding:2px 0}.language-switch{order:2}.profile-heading{grid-template-columns:92px minmax(0,1fr);gap:13px}.profile-portrait{width:92px;height:112px}.profile-heading h1{font-size:clamp(2.15rem,4.2vw,3.6rem)}}
-@media(max-width:800px){.profile-heading{grid-template-columns:112px minmax(0,1fr)}.profile-portrait{width:112px;height:132px}.profile-heading h1{font-size:clamp(2.25rem,7vw,3.8rem)}}
-@media(max-width:480px){.header-inner{gap:7px}.brand{gap:6px;font-size:.76rem;white-space:normal;min-width:0}.brand small{font-size:.53rem}.brand-mark{width:33px;height:33px;min-width:33px;font-size:14px;border-radius:8px}.language-switch{padding:2px;gap:0}.language-switch a{padding:5px;font-size:.66rem}.menu-toggle{font-size:.72rem;padding:6px 7px;min-width:42px}.profile-heading{grid-template-columns:76px minmax(0,1fr);gap:12px}.profile-portrait{width:76px;height:94px;border-radius:12px;border-width:2px}.profile-heading h1{font-size:clamp(1.85rem,7.1vw,2.85rem)}.profile-heading .eyebrow{letter-spacing:.035em;font-size:.59rem;line-height:1.4;margin-bottom:7px}.profile-heading .eyebrow:before{display:none}}
+@media(max-width:960px){.header-inner{min-height:70px;justify-content:flex-start}.brand{margin-right:auto}.menu-toggle{display:block;order:3}.nav{display:none;position:absolute;top:70px;left:0;right:0;background:#f8faf5;border-bottom:1px solid #d8e4d9;padding:12px 23px 18px;box-shadow:0 18px 40px rgba(16,59,37,.075);flex-wrap:wrap;gap:15px}.nav.open{display:flex}.nav a{font-size:.9rem;padding:2px 0}.language-switch{order:2}.profile-heading{grid-template-columns:114px minmax(0,1fr);gap:13px}.profile-portrait{width:114px;height:152px}.profile-heading h1{font-size:clamp(2rem,3.55vw,2.9rem)}}
+@media(max-width:800px){.profile-heading{grid-template-columns:136px minmax(0,1fr)}.profile-portrait{width:136px;height:181px}.profile-heading h1{font-size:clamp(2.15rem,5.8vw,3.3rem)}}
+@media(max-width:480px){.header-inner{gap:7px}.brand{gap:6px;font-size:.76rem;white-space:normal;min-width:0}.brand small{font-size:.53rem}.brand-mark{width:33px;height:33px;min-width:33px;font-size:14px;border-radius:8px}.language-switch{padding:2px;gap:0}.language-switch a{padding:5px;font-size:.66rem}.menu-toggle{font-size:.72rem;padding:6px 7px;min-width:42px}.profile-heading{grid-template-columns:93px minmax(0,1fr);gap:12px}.profile-portrait{width:93px;height:124px;border-radius:12px;border-width:2px}.profile-heading h1{font-size:clamp(1.64rem,5.65vw,2.42rem)}.profile-heading .eyebrow{letter-spacing:.035em;font-size:.59rem;line-height:1.4;margin-bottom:7px}.profile-heading .eyebrow:before{display:none}}
 @media print{.language-switch{display:none}}
 
 </style>
@@ -130,8 +130,10 @@
 <div class="wrap">
 <div class="hero-grid">
 <div>
-<div class="eyebrow">Teaching &amp; research · ENAM</div>
-<h1>Prof. Younes <span>BENHOURIA</span></h1>
+<div class="profile-heading">
+<a class="profile-photo-link" href="profile-photo.webp" target="_blank" rel="noopener" aria-label="View full-size portrait"><img class="profile-portrait" src="profile-photo.webp" alt="Professional portrait of Prof. Younes BENHOURIA" width="900" height="1200" loading="eager" decoding="async"></a>
+<div><div class="eyebrow">Teaching &amp; research · ENAM</div>
+<h1>Prof. Younes <span>BENHOURIA</span></h1></div></div>
 <p class="role">Habilitated Associate Professor (Maître de Conférences Habilité, MCH) · Computational Physics</p>
 <p class="institution">National School of Agriculture of Meknès (ENAM), Morocco</p>
 <p class="hero-theme">Smart agriculture, connected devices and artificial intelligence</p><p class="intro">My work brings together materials physics and digital technologies, combining scientific modelling, data analysis and connected systems for sustainable agriculture applications.</p><div class="focus-links" aria-label="Research topics"><a href="#axe-agritech"><span class="topic-dot" aria-hidden="true"></span>Smart Agriculture</a><a href="#axe-agritech"><span class="topic-dot" aria-hidden="true"></span>IoT</a><a href="#axe-ia"><span class="topic-dot" aria-hidden="true"></span>AI &amp; Data Science</a></div>
